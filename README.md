@@ -6,4 +6,4 @@
 
 
 
-NOTE :- This is just for practice and it can't be used in real world application to seed requests on route use postman or thunder client or other API testing services
+NOTE :- This is just for practice and it can't be used in real world application to seed requests on route use postman or thunder client or other API testing ser
